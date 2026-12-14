@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IES Margarita Salas</title>
+    <meta name="description"
+        content="Instituto Margarita Salas - Centro educativo plurilingüe con programas de ESO, Bachillerato y Ciclo Formativo de Farmacia. Excelencia académica e intercambios internacionales.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=37">
+    <link rel="icon" href="img/centro/logo.png">
+</head>
+
+<body>
+    <!-- Mobile Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="img/centro/logo.png" alt="Logo IES Margarita Salas" class="nav-logo">
+                <span>IES Margarita Salas</span>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#oferta">Oferta</a></li>
+                <li><a href="#resultados">Resultados</a></li>
+                <li><a href="#plurilinguismo">Idiomas</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#instalaciones">Instalaciones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-carousel">
+            <div class="hero-slide active">
+                <div class="hero-content">
+                    <h1>Instituto Margarita Salas</h1>
+                    <p class="hero-quote">"Para un maestro, el orgullo más importante es que los discípulos le superen"
+                    </p>
+                    <p class="hero-author">Margarita Salas</p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Oferta Académica -->
+    <section id="oferta">
+        <div class="container">
+            <h2 class="section-title slide-in-left">Oferta Académica</h2>
+            <div class="card-grid card-grid-4">
+                <div class="card zoom-in">
+                    <div class="card-icon"><i data-lucide="book-open"></i></div>
+                    <h3>ESO Plurilingüe</h3>
+                    <p class="card-subtitle">Francés/Inglés</p>
+                    <ul>
+                        <li>Biología y Geología (FRA)</li>
+                        <li>Música (FRA)</li>
+                        <li>Matemáticas (ING)</li>
+                    </ul>
+                    <p class="card-note">Materias ANL 1º ESO</p>
+                </div>
+
+                <div class="card zoom-in">
+                    <div class="card-icon"><i data-lucide="graduation-cap"></i></div>
+                    <h3>Bachillerato</h3>
+                    <p class="card-subtitle">Bilingüe de francés</p>
+                    <ul>
+                        <li>Filosofía bilingüe (1º BTO)</li>
+                        <li>EF bilingüe (1º BTO)</li>
+                    </ul>
+                    <p class="card-subtitle">No Bilingüe</p>
+                    <ul>
+                        <li>1er idioma francés</li>
+                        <li>1er idioma inglés</li>
+                    </ul>
+                    <p class="card-note">1º y 2º Bachillerato</p>
+                </div>
+
+                <div class="card zoom-in">
+                    <div class="card-icon"><i data-lucide="podium"></i></div>
+                    <h3>BachiBAC</h3>
+                    <p class="card-subtitle">Bachillerato currículo mixto español y francés</p>
+                    <ul>
+                        <li>Bachillerato de excelencia</li>
+                        <li>Obtención de doble titulación</li>
+                        <li>Acceso a la Universidad española y francesa</li>
+                    </ul>
+                    <p class="card-note">1º y 2º Bachillerato</p>
+                </div>
+                <div class="card zoom-in">
+                    <div class="card-icon"><i data-lucide="microscope"></i></div>
+                    <h3>Ciclo Formativo Grado Medio</h3>
+                    <p class="card-subtitle">Farmacia y Parafarmacia</p>
+                    <ul>
+                        <li>Formación de calidad</li>
+                        <li>Prácticas en empresas</li>
+                        <li>Alta empleabilidad</li>
+                        <li>Dos cursos académicos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resultados Académicos -->
+    <section id="resultados">
+        <div class="container">
+            <h2 class="section-title flip-in">Resultados Académicos</h2>
+            <div class="stats-grid">
+                <div class="stat-card scale-in">
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-symbol">%</div>
+                    <div class="stat-label">Tasa de Promoción</div>
+                </div>
+                <div class="stat-card scale-in">
+                    <div class="stat-number" data-target="90">0</div>
+                    <div class="stat-symbol">%</div>
+                    <div class="stat-label">Titulación 4º ESO</div>
+                </div>
+                <div class="stat-card scale-in">
+                    <div class="stat-number" data-target="88">0</div>
+                    <div class="stat-symbol">%</div>
+                    <div class="stat-label">Titulación 2º BTO</div>
+                </div>
+                <div class="stat-card scale-in">
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-symbol">%</div>
+                    <div class="stat-label">Certificaciones de francés B1/B2 por EOI</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plurilingüismo -->
+    <section id="plurilinguismo">
+        <div class="container">
+            <h2 class="section-title slide-in-right">Plurilingüismo</h2>
+            <div class="card-grid">
+                <!-- Intercambios Francia -->
+                <div class="card fade-up card-expandable bg-intercambios-francia clickable-image"
+                    data-image="img/centro/intercambios_francia.jpg">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="luggage"></i></div>
+                    <h3>Intercambios Francia</h3>
+                    <p>3º ESO Intercambio a Canet-en-Roussillon (Perpignan)<br>1º BTO Intercambio Rennes - París</p>
+                    <button class="btn-saber-mas" data-target="intercambios-francia">Saber más</button>
+                    <div class="card-details" id="intercambios-francia">
+                        <h4>3º ESO</h4>
+                        <ul>
+                            <li>24 alumnos</li>
+                            <li>Duración: 10 días</li>
+                            <li>Actividades deportivas y visitas culturales variadas</li>
+                            <li>Convivencia en familia y reciprocidad</li>
+                        </ul>
+                        <h4>1º BTO</h4>
+                        <ul>
+                            <li>Entre 24 y 29 alumnos</li>
+                            <li>Duración: 10 días (8 en Rennes y 2 en París)</li>
+                            <li>Actividades y visitas culturales variadas</li>
+                            <li>Convivencia en familia y reciprocidad</li>
+                        </ul>
+                        <button class="btn-cerrar">Cerrar</button>
+                    </div>
+                </div>
+
+                <!-- PicassoMob -->
+                <div class="card fade-up card-expandable bg-picassomob clickable-image"
+                    data-image="img/centro/picassomob.png">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="plane-takeoff"></i></div>
+                    <h3>PicassoMob</h3>
+                    <p>Programa de movilidad individual con reciprocidad<br>Dirigido a 5 alumnos de Bachillerato
+                        bilingüe de francés</p>
+                    <button class="btn-saber-mas" data-target="picassomob">Saber más</button>
+                    <div class="card-details" id="picassomob">
+                        <p>Esta modalidad combina intercambio con estancia de estudio:</p>
+                        <ul>
+                            <li>Duración de la estancia: 1 mes</li>
+                            <li>Asistencia a clases en un instituto francés</li>
+                            <li>Convivencia en familia de intercambio</li>
+                            <li>Acogida posterior de los chicos franceses en el Margarita Salas</li>
+                            <li>Dotación económica de 300€ por alumno</li>
+                        </ul>
+                        <button class="btn-cerrar">Cerrar</button>
+                    </div>
+                </div>
+
+                <!-- eTwinning Burdeos -->
+                <div class="card fade-up card-expandable bg-etwinning clickable-image"
+                    data-image="img/centro/eTwinning.jpg">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="users"></i></div>
+                    <h3>eTwinning Burdeos</h3>
+                    <p>4º ESO<br>Trabajo colaborativo entre nuestros alumnos de 4º ESO y alumnos de Burdeos del mismo
+                        nivel</p>
+                    <button class="btn-saber-mas" data-target="etwinning">Saber más</button>
+                    <div class="card-details" id="etwinning">
+                        <ul>
+                            <li>Preparación online, mails entre noviembre y abril</li>
+                            <li>En marzo o abril vienen los chicos/as franceses a trabajar presencialmente en el
+                                proyecto</li>
+                            <li>Este año: "Conoce nuestra Semana Santa"</li>
+                        </ul>
+                        <button class="btn-cerrar">Cerrar</button>
+                    </div>
+                </div>
+
+                <!-- Refuerzo Gratuito -->
+                <div class="card fade-up bg-refuerzo-gratuito">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="speech"></i></div>
+                    <h3>Refuerzo Gratuito</h3>
+                    <p>Clases extraescolares gratuitas Inglés y Francés<br>Mejora de la competencia oral en lenguas
+                        extranjeras<br>Grupos reducidos de 1º y 2º ESO, 2h/semana</p>
+                </div>
+
+                <!-- Instituto Lengua Francesa -->
+                <div class="card fade-up card-expandable bg-ilf">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="landmark"></i></div>
+                    <h3>Instituto de Lengua Francesa</h3>
+                    <p>Centro examinador oficial DELF/DALF<br>Convenio aprobado por Delegación</p>
+                    <button class="btn-saber-mas" data-target="ilf">Saber más</button>
+                    <div class="card-details" id="ilf">
+                        <p>Entre abril y mayo en el Margarita Salas se realizan las pruebas orales y escritas de B1 y B2
+                            de Francés sin necesidad de desplazarse.</p>
+                        <button class="btn-cerrar">Cerrar</button>
+                    </div>
+                </div>
+
+                <!-- Certificaciones B1/B2 -->
+                <div class="card fade-up card-destacada bg-certificaciones-b1b2 clickable-image"
+                    data-image="img/centro/Certificaciones B1 B2.png">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="award"></i></div>
+                    <h3>Certificaciones B1/B2 por la EOI</h3>
+                    <p>Preparación específica para alumnos de 1º Bachillerato</p>
+                    <ul>
+                        <li>Preparación intensiva para exámenes oficiales</li>
+                        <li>Clases específicas de conversación y gramática</li>
+                        <li>Simulacros de examen</li>
+                    </ul>
+                </div>
+
+                <!-- Chino -->
+                <div class="card fade-up bg-chino">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="languages"></i></div>
+                    <h3>Chino</h3>
+                    <p>Aula Confucio - Introducción al idioma y cultura china<br>Clases extraescolares por la tarde,
+                        2h/semana</p>
+                </div>
+
+                <!-- Cambridge -->
+                <div class="card fade-up bg-cambridge">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="book-open-check"></i></div>
+                    <h3>Cambridge</h3>
+                    <p>Centro preparador oficial de exámenes Cambridge</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos de Centro -->
+    <section id="proyectos">
+        <div class="container">
+            <h2 class="section-title bounce-in">Proyectos de Centro</h2>
+
+            <div class="timeline">
+                <!-- Recreos Inclusivos -->
+                <div class="timeline-item right slide-in-left">
+                    <div class="timeline-content bg-recreos-inclusivos clickable-image"
+                        data-image="img/centro/recreos_inclusivos.jpeg">
+                        <div class="timeline-icon"><i data-lucide="chess-queen"></i></div>
+                        <h3>Recreos Inclusivos</h3>
+                        <p>Fútbol, baloncesto, voleibol, ping pong, juegos de mesa y ajedrez. Convivencia y deporte.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Investiga y Descubre -->
+                <div class="timeline-item left slide-in-right">
+                    <div class="timeline-content bg-escape-room clickable-image"
+                        data-image="img/centro/escape_room.jpeg">
+                        <div class="timeline-icon"><i data-lucide="brain"></i></div>
+                        <h3>Investiga y Descubre</h3>
+                        <p>Proyectos de investigación para alumnado altamente motivado.<br>Escape Room + Juegos de
+                            estrategia ganadora con IA.</p>
+                    </div>
+                </div>
+
+                <!-- Olimpiada Matemática -->
+                <div class="timeline-item right slide-in-left">
+                    <div class="timeline-content bg-olimpiada clickable-image"
+                        data-image="img/centro/olimpiada_matemática.jpeg">
+                        <div class="timeline-icon"><i data-lucide="calculator"></i></div>
+                        <h3>Olimpiada Matemática</h3>
+                        <p>Competiciones matemáticas. Desarrollo del pensamiento lógico y resolución de problemas.</p>
+                    </div>
+                </div>
+
+               <!-- CD Base Margarita Salas -->
+                <div class="timeline-item left slide-in-right">
+                    <div class="timeline-content bg-cd-base clickable-image" data-image="img/centro/CD Base.jpg">
+                        <div class="timeline-icon"><i data-lucide="trophy"></i></div>
+                        <h3>CD Base Margarita Salas</h3>
+                        <p>Equipo de baloncesto femenino. Deporte femenino y valores del trabajo en equipo.</p>
+                    </div>
+                </div>
+
+                <!-- Huerto Escolar -->
+                <div class="timeline-item right slide-in-left">
+                    <div class="timeline-content bg-huerto clickable-image" data-image="img/centro/huerto.jpg">
+                        <div class="timeline-icon"><i data-lucide="sprout"></i></div>
+                        <h3>Huerto Escolar</h3>
+                        <p>Educación ambiental dentro del "Programa Aldea"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Nuestro Sello -->
+    <section id="sello">
+        <div class="container">
+            <h2 class="section-title rotate-in">Nuestro Sello</h2>
+            <div class="card-grid">
+                <!-- Días de Convivencia -->
+                <div class="card flip-in bg-jornadas-convivencia clickable-sello">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="calendar-heart"></i></div>
+                    <h3>Días de Convivencia</h3>
+                    <p>Jornadas de convivencia. Navidad, semana cultural con MasterChef y actividades deportivas
+                        profesores-alumnos</p>
+                </div>
+
+                <!-- Jornada Convivencia 1º ESO -->
+                <div class="card flip-in bg-convivencia-1eso clickable-sello">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="handshake"></i></div>
+                    <h3>Jornada Convivencia</h3>
+                    <p>Convivencia 1º ESO. Programa para 1º ESO que se ampliará a 6º de Primaria para facilitar la
+                        transición</p>
+                </div>
+
+                <!-- Solidaridad -->
+                <div class="card flip-in bg-solidaridad clickable-sello">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="heart"></i></div>
+                    <h3>Solidaridad</h3>
+                    <p>Aprendizaje-servicio en residencias de ancianos y hospitales, mercadillos solidarios, recogida de
+                        alimentos para la ONG "SOS refugiados". Fomento de valores solidarios y de cooperación.</p>
+                </div>
+
+                <!-- Viajes Fin de Curso -->
+                <div class="card flip-in bg-viajes clickable-sello">
+                    <div class="card-overlay"></div>
+                    <div class="card-icon"><i data-lucide="plane"></i></div>
+                    <h3>Viajes Fin de Curso</h3>
+                    <p>Incluyendo premios especiales para los ganadores del concurso MasterChef</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios Carousel -->
+    <section id="testimonios">
+        <div class="container">
+            <h2 class="section-title slide-in-bottom">Testimonios</h2>
+            <div class="testimonial-carousel-container">
+                <button class="carousel-arrow prev" id="prevTestimonial" aria-label="Anterior">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z" />
+                    </svg>
+                </button>
+
+                <div class="testimonial-carousel">
+                    <div class="testimonial-track">
+                        <div class="testimonial active">
+                            <video class="testimonial-video" controls>
+                                <source src="img/testimonios/Joseba AMPA.mp4" type="video/mp4">
+                                Tu navegador no soporta videos HTML5.
+                            </video>
+                            <p class="testimonial-author">Joseba</p>
+                            <p class="testimonial-role">Familia - AMPA</p>
+                        </div>
+
+                        <div class="testimonial">
+                            <video class="testimonial-video" controls>
+                                <source src="img/testimonios/Lucía Molina.mp4" type="video/mp4">
+                                Tu navegador no soporta videos HTML5.
+                            </video>
+                            <p class="testimonial-author">Lucía Molina</p>
+                            <p class="testimonial-role">Alumna</p>
+                        </div>
+
+                        <div class="testimonial">
+                            <video class="testimonial-video video-lucia-marcos" controls>
+                                <source src="img/testimonios/Lucía Marcos.mp4" type="video/mp4">
+                                Tu navegador no soporta videos HTML5.
+                            </video>
+                            <p class="testimonial-author">Lucía Marcos</p>
+                            <p class="testimonial-role">Alumna</p>
+                        </div>
+
+                        <div class="testimonial">
+                            <video class="testimonial-video video-adrian-iniguez" controls>
+                                <source src="img/testimonios/Adrián Íñiguez.mp4" type="video/mp4">
+                                Tu navegador no soporta videos HTML5.
+                            </video>
+                            <p class="testimonial-author">Andrés Íñiguez</p>
+                            <p class="testimonial-role">Antiguo Alumno</p>
+                        </div>
+
+                        <div class="testimonial">
+                            <video class="testimonial-video" controls>
+                                <source src="img/testimonios/Carlos Lozano.mp4" type="video/mp4">
+                                Tu navegador no soporta videos HTML5.
+                            </video>
+                            <p class="testimonial-author">Carlos Lozano</p>
+                            <p class="testimonial-role">Antiguo Alumno</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-arrow next" id="nextTestimonial" aria-label="Siguiente">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z" />
+                    </svg>
+                </button>
+            </div>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+        </div>
+    </section>
+
+    <!-- Instalaciones -->
+    <section id="instalaciones">
+        <div class="container">
+            <h2 class="section-title pulse-in">Instalaciones</h2>
+            <div class="gallery-grid gallery-grid-3">
+                <div class="gallery-item scale-rotate clickable-image bg-pistas-deportivas"
+                    data-image="img/centro/pistas_deportivas.jpg">
+                    <span>Pistas Deportivas</span>
+                </div>
+                <div class="gallery-item scale-rotate clickable-image bg-gimnasio" data-image="img/centro/gimnasio.jpg">
+                    <span>Gimnasio</span>
+                </div>
+                <div class="gallery-item scale-rotate clickable-image bg-aula-tic" data-image="img/centro/aula_tic.jpg">
+                    <span>Aula TIC</span>
+                </div>
+                <div class="gallery-item scale-rotate clickable-image bg-laboratorio"
+                    data-image="img/centro/laboratorio.jpg">
+                    <span>Laboratorio</span>
+                </div>
+                <div class="gallery-item scale-rotate clickable-image bg-biblioteca"
+                    data-image="img/centro/biblioteca.png">
+                    <span>Biblioteca</span>
+                </div>
+                <div class="gallery-item scale-rotate clickable-image bg-sum" data-image="img/centro/SUM.jpg">
+                    <span>SUM</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para imágenes -->
+    <div id="imageModal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <!-- Contacto -->
+    <section id="contacto">
+        <div class="container">
+            <h2 class="section-title slide-in-bottom">Contacto</h2>
+            <div class="contact-container">
+                <iframe src="https://forms.gle/2cQf8zS7NX8C75N88" width="100%" height="800" frameborder="0"
+                    marginheight="0" marginwidth="0">Cargando…</iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enlace IES -->
+    <section id="enlace-ies">
+        <div class="container">
+            <div class="ies-link-box">
+                <p>Acceder a la página principal del IES Margarita Salas</p>
+                <a href="http://www.iesmargaritasalas.org" target="_blank"
+                    rel="noopener noreferrer">www.iesmargaritasalas.org</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificaciones y Logos -->
+    <section id="certificaciones">
+        <div class="container">
+            <h2 class="section-title wave-in">Certificaciones</h2>
+            <div class="logos-grid logos-grid-fixed">
+                <div class="logo-badge"><img src="img/logos/erasmus+.png" alt="Erasmus+"></div>
+                <div class="logo-badge"><img src="img/logos/label frances.jpg" alt="Label France"></div>
+                <div class="logo-badge"><img src="img/logos/EOI.jpg" alt="EOI"></div>
+                <div class="logo-badge"><img src="img/logos/aula-confucio.jpg" alt="Aula Confucio"></div>
+                <div class="logo-badge logo-cambridge"><img src="img/logos/CambridgeAssessment.png" alt="Cambridge">
+                </div>
+                <div class="logo-badge"><img src="img/logos/UnionEuropea.png" alt="Unión Europea"></div>
+                <div class="logo-badge"><img src="img/logos/gobierno.png" alt="Gobierno"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Instituto Margarita Salas</p>
+            <p class="footer-subtitle">Excelencia Educativa Plurilingüe</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
